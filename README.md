@@ -365,7 +365,7 @@ $$
 \frac{k_B T_c^{(2D)}}{J_{\mathrm{pair}}}
 =
 \frac{2}{\ln(1+\sqrt{2})}
-\approx2.269
+\approx 2.269
 $$
 
 In this implementation, the interaction term counts each pair twice, so the equivalent unique-pair coupling is:
