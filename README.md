@@ -361,12 +361,12 @@ Several implementation details are important when interpreting the simulation:
 
 For comparison, the infinite, zero-field, square-lattice Ising model with each nearest-neighbor pair counted once has the exact critical-temperature relation:
 
-\begin{equation}
+```math
 \frac{k_B T_c^{(2D)}}{J_{\mathrm{pair}}}
 =
 \frac{2}{\ln(1+\sqrt{2})}
 \approx 2.269
-\end{equation}
+```
 
 In this implementation, the interaction term counts each pair twice, so the equivalent unique-pair coupling is:
 
